@@ -52,7 +52,7 @@ jobs:
 
     # Initialize a new or existing Terraform working directory by creating initial files, loading any remote state, downloading modules, etc.
     - name: Terraform Init
-      run: terraform init
+      run: terraform init -lockfile=readonly
 
     # Checks that all Terraform configuration files adhere to a canonical format
     # Will fail the build if not
@@ -142,7 +142,7 @@ jobs:
 
     # Initialize a new or existing Terraform working directory by creating initial files, loading any remote state, downloading modules, etc.
     - name: Terraform Init
-      run: terraform init
+      run: terraform init -lockfile=readonly
 
     # Download saved plan from artifacts  
     - name: Download Terraform Plan
